@@ -14,8 +14,9 @@ app.use(express.json());
 app.post("/api/predict", async (req, res) => {
   try {
     const flaskResponse = await axios.post(
-      "http://127.0.0.1:5001/predict",
-      req.body
+  "https://water-resource-monitoring-dashboard.onrender.com/predict",
+  req.body
+
     );
 
     res.json(flaskResponse.data);

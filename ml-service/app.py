@@ -60,7 +60,11 @@ def predict():
     })
 
 # ---------- START ----------
+<<<<<<< HEAD
 
+=======
+import os
+>>>>>>> 8663a87 (updated)
 
 if __name__ == "__main__":
     app.run(
