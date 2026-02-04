@@ -1,0 +1,16 @@
+# Node
+node_modules/
+npm-debug.log
+
+# Python
+mlenv/
+__pycache__/
+*.pyc
+
+# Vite / React
+dist/
+.vite/
+
+# OS
+.DS_Store
+.env
